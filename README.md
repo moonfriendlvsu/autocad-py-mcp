@@ -5,6 +5,19 @@ MCP-коннектор для открытого AutoCAD с одним инст�
 
 *English: an MCP server with a single `run_python` tool. One script computes with numpy/shapely and draws in the open AutoCAD through COM. Each call is one undo group.*
 
+## Установка через агента
+
+Вставьте в Claude Code или Codex:
+
+```text
+Скачай https://github.com/moonfriendlvsu/autocad-py-mcp и установи по README.
+Создай .venv и поставь библиотеки туда. Проверь, что стоит полный AutoCAD, а не LT.
+Подключи только для папки, где я работаю с этой программой: спроси, какая. Ничего существующего не затирай, перед правкой настроек сделай копию.
+В конце проверь, что коннектор отвечает, и напиши, что мне нужно сделать руками.
+```
+
+Поставить сразу все коннекторы (SketchUp, AutoCAD, 3ds Max, Blender, Revit): [INSTALL_ALL.md](https://github.com/moonfriendlvsu/sketchup-mcp/blob/main/INSTALL_ALL.md).
+
 ## Что нужно
 
 Windows и AutoCAD с поддержкой COM (LT не подойдёт), Python 3.13. Проверялось с AutoCAD 2026.
